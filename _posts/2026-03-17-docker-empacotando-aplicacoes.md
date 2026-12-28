@@ -3,7 +3,7 @@ title: Docker - Empacotando Aplicações e Sistemas
 author: victoabreu
 date: 2026-03-17 19:08:55 -0300
 categories: [Docker]
-tags: [docker, container, app]
+tags: [devops, docker, container, app]
 image:
   path: /assets/img/posts/docker-empacotando-aplicacoes/docker_new.png
   alt: Imagem meramente ilustrativa devido a direitos autorais
