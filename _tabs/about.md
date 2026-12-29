@@ -1,8 +1,8 @@
----
+<!-- ---
 # the default layout is 'page'
 icon: fas fa-info-circle
 order: 4
----
+--- -->
 
 [![Release](https://img.shields.io/github/v/release/cotes2020/jekyll-theme-chirpy?logo=github&color=blue)](https://github.com/cotes2020/jekyll-theme-chirpy/releases/latest)
 
