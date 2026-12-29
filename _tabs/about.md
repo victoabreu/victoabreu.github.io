@@ -8,7 +8,7 @@ order: 4
 
 A minimal, responsive, and feature-rich Jekyll theme for technical writing. [Open source](https://github.com/cotes2020/jekyll-theme-chirpy/) and hosted on GitHub since 2019.
 
-Follow the [tutorials](/categories/tutorial/) to quickly set up a free personal blog! All documentation is also available in the [Wiki](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+Follow the [tutorials](https://chirpy.cotes.page/categories/tutorial/) to quickly set up a free personal blog! All documentation is also available in the [Wiki](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
 
 ## Features[](#features)
 
