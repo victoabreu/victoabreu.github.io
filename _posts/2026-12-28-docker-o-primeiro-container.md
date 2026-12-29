@@ -11,7 +11,7 @@ image:
 
 Diferente das máquinas virtuais, que demandam um certo cuidado como snapshots, backups e afins, contêineres são de natureza efêmera e portanto foram concebidos para serem criados e destruídos a qualquer momento, sem grandes impactos para o ecossistema como um todo. Isso porque você só precisa se preocupar em persistir os dados em outro lugar (chamado de volume) que não seja o próprio contêiner (área dinâmica e muito volátil). Mas calma, vamos por partes e com o básico primeiro.
 
-> LEMBRE-SE: Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s).
+> **LEMBRE-SE:** Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s).
 {: .prompt-warning }
 
 ## Instalando o Docker
