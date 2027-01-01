@@ -11,7 +11,7 @@ image:
 
 Diferente das máquinas virtuais, que demandam um certo cuidado como snapshots, backups e afins, contêineres são de natureza efêmera e portanto foram concebidos para serem criados e destruídos a qualquer momento, sem grandes impactos para o ecossistema como um todo. Isso porque você só precisa se preocupar em persistir os dados em outro lugar (chamado de volume) que não seja o próprio contêiner (área dinâmica e muito volátil). Mas calma, vamos por partes e com o básico primeiro.
 
-> **LEMBRE-SE:** Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s).
+> **LEMBRE-SE:** Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s) utilizando a mesma.
 {: .prompt-warning }
 
 ## Instalando o Docker
@@ -22,9 +22,9 @@ Para instalar o docker, escolha o seu sistema operacional:
 
 Visite a página [Docker Desktop for Mac](https://www.docker.com/products/docker-desktop/)
 
-Clique em "Download Docker Desktop".
+Clique em <kbd>Download Docker Desktop</kbd>.
 
-Abra e arraste para "Applications".
+Abra e arraste para <kbd>Applications</kbd>.
 
 Inicie o docker clicando no novo ícone.
 
@@ -38,9 +38,9 @@ docker --version
 
 Visite a página [Docker Desktop for Windows](https://www.docker.com/products/docker-desktop/)
 
-Clique em "Download Docker Desktop".
+Clique em <kbd>Download Docker Desktop<kbd>.
 
-Abra e "NEXT, NEXT, NEXT, FINISH".
+Abra e <kbd>NEXT, NEXT, NEXT, FINISH</kbd>.
 
 Inicie o docker clicando no novo ícone.
 
@@ -60,15 +60,35 @@ Baixe o script oficial.
 curl -fsSL https://get.docker.com -o get-docker.sh
 ```
 
-Rode com poderes de ROOT.
+Rode com poderes de <kbd>ROOT</kbd>.
 
 ```bash
 sudo sh get-docker.sh
 ```
 
-Assim como anteriormente, ao final teste com:
+Assim como anteriormente:
 
 ```bash
 docker --version
 ```
 
+## 3 Conceitos Básicos
+
+### Container
+
+Trata-se de um processo comum e local, pertencente a um dado computador, isolado dos demais processos e que possui:
+
+- **Sistema de arquivos.** Pastas, diretórios, bibliotecas, binários, e afins. Estão todos aqui e visíveis apenas para este container em questão.
+- **Rede.** Interfaces, hostname, etc.
+- **Memória e CPU.** Quantidade e limite de uso. Além de seus respectivos processos, é claro.
+
+### Imagem
+
+Refere-se ao pacote que contém tudo o que um container necessita para iniciar. Ex: sistema operacional, arquivos, código-fonte, dependências, configurações.
+
+Duas singularidades fazem de uma imagem bastante útil na hora de trabalhar:
+
+- **Imutabilidade** → Depois de construída (build), não pode ser alterada. Além disso, pode ser usada por um ou mais containers, sem limitações ou restrições. Para mudar algo, é preciso gerar uma nova imagem.
+- **Camadas** → Feita de camadas, cada uma constitui uma mudança no sistema de arquivos. Por exemplo, uma imagem do `Node.js` nada mais é do que uma base Debian somada a outras que adicionam o próprio node, suas depedências e código-fonte.
+
+### Registro
