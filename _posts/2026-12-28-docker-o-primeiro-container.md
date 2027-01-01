@@ -38,7 +38,7 @@ docker --version
 
 Visite a página [Docker Desktop for Windows](https://www.docker.com/products/docker-desktop/)
 
-Clique em <kbd>Download Docker Desktop<kbd>.
+Clique em <kbd>Download Docker Desktop</kbd>.
 
 Abra e <kbd>NEXT, NEXT, NEXT, FINISH</kbd>.
 
@@ -92,3 +92,11 @@ Duas singularidades fazem de uma imagem bastante útil na hora de trabalhar:
 - **Camadas** → Feita de camadas, cada uma constitui uma mudança no sistema de arquivos. Por exemplo, uma imagem do `Node.js` nada mais é do que uma base Debian somada a outras que adicionam o próprio node, suas depedências e código-fonte.
 
 ### Registro
+
+**De onde vem tudo isso?** Esse é o papel do registro (registry). Um serviço para armarzenar imagens e compartilhá-las com qualquer pessoa. O padrão e mais famoso de todos é o Docker Hub (docker.io).
+
+Palavras-chave, e muito importantes, são:
+
+- **Registry.** É um serviço (background).
+- **Repositório.** É uma coleção de imagens dentro do registro.
+- **Tag.** É um nome para uma imagem específica.
