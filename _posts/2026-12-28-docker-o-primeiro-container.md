@@ -93,10 +93,36 @@ Duas singularidades fazem de uma imagem bastante útil na hora de trabalhar:
 
 ### Registro
 
-**De onde vem tudo isso?** Esse é o papel do registro (registry). Um serviço para armarzenar imagens e compartilhá-las com qualquer pessoa. O padrão e mais famoso de todos é o Docker Hub (docker.io).
+**De onde vem tudo isso?** Esse é o papel do registro (registry). Um serviço para armarzenar imagens e compartilhá-las com qualquer pessoa. O padrão e mais famoso de todos é o [Docker Hub](https://hub.docker.com) (docker.io)
 
 Palavras-chave, e muito importantes, são:
 
 - **Registry.** É um serviço (background).
 - **Repositório.** É uma coleção de imagens dentro do registro.
 - **Tag.** É um nome para uma imagem específica.
+
+## Exemplo #1: App HELLO
+
+Aplicativo simples em modo texto. Sem sair do terminal e com apenas um único container.
+
+### Hello-World
+
+Execute e veja se funcionou:
+
+```bash
+docker run hello-world
+```
+
+A saída será essa:
+
+```bash
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+4f55086f7dd0: Pull complete
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+```
+
+## Exemplo #2: App TODO
