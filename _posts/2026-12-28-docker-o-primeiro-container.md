@@ -101,7 +101,7 @@ Palavras-chave, e muito importantes, são:
 - **Repositório.** É uma coleção de imagens dentro do registro.
 - **Tag.** É um nome para uma imagem específica.
 
-## Exemplo #1: App HELLO
+## Exemplo 1: App HELLO
 
 Aplicativo simples em modo texto. Sem sair do terminal e com apenas um único container.
 
@@ -125,4 +125,46 @@ Hello from Docker!
 This message shows that your installation appears to be working correctly.
 ```
 
-## Exemplo #2: App TODO
+## Exemplo 2: App TODO
+
+Aplicativo mais elaborado com interface gráfica. Necessário validar abrindo o navegador.
+
+### Lista de Tarefas
+
+Execute para baixar a imagem primeiro:
+
+```bash
+docker build -t todo-app https://github.com/docker/getting-started-todo-app.git
+```
+
+Saída:
+
+```bash
+$ docker build -t todo-app https://github.com/docker/getting-started-todo-app.git
+[+] Building 83.4s (26/26) FINISHED              docker:default
+ => [internal] load git source https://github.com/docker/  6.2s
+ => [internal] load metadata for docker.io/library/node:2  1.1s
+ => [base 1/2] FROM docker.io/library/node:22@sha256:826  25.3s
+ => [base 2/2] WORKDIR /usr/local/app                      0.2s
+ => [client-build 1/1] RUN npm run build                   2.1s
+ => [test 1/1] RUN npm run test                            0.6s
+ => [final 6/6] COPY --from=client-build /usr/local/app/d  0.0s
+ => => exporting manifest list sha256:4edbe5e0f1d3396d664  0.0s
+ => => naming to docker.io/library/todo-app:latest         0.0s
+ => => unpacking to docker.io/library/todo-app:latest      4.4s
+```
+
+Liste as imagens locais e/ou baixadas:
+
+```bash
+docker image ls
+```
+
+Saída:
+
+```bash
+$ docker image ls
+IMAGE             ID             DISK USAGE   CONTENT SIZE   EXTRA
+todo-app:latest   4edbe5e0f1d3       1.67GB          413MB
+```
+
