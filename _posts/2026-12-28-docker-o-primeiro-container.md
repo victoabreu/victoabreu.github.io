@@ -11,7 +11,7 @@ image:
 
 Diferente das máquinas virtuais, que demandam um certo cuidado como snapshots, backups e afins, contêineres são de natureza efêmera e portanto foram concebidos para serem criados e destruídos a qualquer momento, sem grandes impactos para o ecossistema como um todo. Isso porque você só precisa se preocupar em persistir os dados em outro lugar (chamado de volume) que não seja o próprio contêiner (área dinâmica e muito volátil). Mas calma, vamos por partes e com o básico primeiro.
 
-> **LEMBRE-SE:** Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s) utilizando a mesma.
+> **LEMBRE-SE: Caso esqueça de persistir os dados, todo o trabalho feito será perdido. Arquivos, configurações, etc. Ou seja, instruções e comandos executados por fora da imagem padrão escolhida serão "esquecidos" pelo(s) próximo(s) container(s) a ser(em) criado(s) utilizando a mesma.**
 {: .prompt-warning }
 
 ## Instalando o Docker
@@ -127,7 +127,7 @@ This message shows that your installation appears to be working correctly.
 
 Explicando ... O docker buscou por `hello-world` (imagem) localmente, no host em execução. Como não encontrou, ele "puxou" (download) do registro configurado. Nesse caso, o **Docker Hub**. Em seguida, criou um container baseado e simplesmente o executou. O mesmo exibiu a mensagem e "quitou" (saiu). Em outras palavras, encerrou sua missão.
 
-> Guarde bem essa lógica (workflow) pois será bastante recorrente a partir de agora.
+> **Guarde bem essa lógica (workflow) pois será bastante recorrente a partir de agora.**
 {: .prompt-tip }
 
 ## Exemplo 2: App TODO
