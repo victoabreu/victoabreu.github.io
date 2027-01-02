@@ -125,6 +125,11 @@ Hello from Docker!
 This message shows that your installation appears to be working correctly.
 ```
 
+Explicando ... O docker buscou por `hello-world` (imagem) localmente, no host em execução. Como não encontrou, ele "puxou" (download) do registro configurado. Nesse caso, o **Docker Hub**. Em seguida, criou um container baseado e simplesmente o executou. O mesmo exibiu a mensagem e "quitou" (saiu). Em outras palavras, encerrou sua missão.
+
+> Guarde bem essa lógica (workflow) pois será bastante recorrente a partir de agora.
+{: .prompt-tip }
+
 ## Exemplo 2: App TODO
 
 Aplicativo mais elaborado com interface gráfica. Necessário validar abrindo o navegador.
